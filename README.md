@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi, I'm Gabriel
 
-<!--
-**gabrielabreuar/gabrielabreuar** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring IT support and network technician based in Miami, FL.
 
-Here are some ideas to get you started:
+- Working toward my Cisco CCNA (exam planned for early 2027)
+- Hands-on with Active Directory, Group Policy, help desk ticketing with Jira, and Cisco Packet Tracer
+- Looking for a help desk, desktop support, or junior network technician role
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+
+| Project | What it shows |
+|---|---|
+| [Packet Tracer Static Routing Troubleshooting](link) | Diagnosed and fixed three router misconfigurations using the CLI |
+| [Active Directory Home Lab](link) | Domain controller, users, groups, Group Policy, and a domain-joined client |
+| [Help Desk Ticketing Lab](link) | Request types, queues, 10 simulated tickets, and a knowledge base |
+
+## Contact
+
+[LinkedIn] https://www.linkedin.com/in/gabriel-abreu-arana/ | gabreuarana2920@gmail.com
